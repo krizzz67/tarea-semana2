@@ -55,11 +55,17 @@ public class tareasemana3 {
             System.out.println("calificacion: " + nota + " -> " + resultado);
             System.out.println();
 
+            
             i++;//?????
         }
         System.out.println("byeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee");
 
+
         sc.close();
+
+
+
+
     }
 }
 
